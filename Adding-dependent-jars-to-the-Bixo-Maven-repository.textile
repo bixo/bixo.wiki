@@ -31,4 +31,4 @@ h1. Creating Maven files
 
 For example,
 
-@mvn deploy:deploy-file -Dfile=/Users/kenkrugler/Tools/cascading-wip-1.1-116-hadoop-0.19.0+/cascading-core-1.1-WIP-116.jar -DpomFile=/Users/kenkrugler/Tools/cascading-wip-1.1-116-hadoop-0.19.0+/cascading-core-1.1-WIP-116.pom -Durl=file:///Users/kenkrugler/git/bixo-pages/repo/@
+@mvn deploy:deploy-file -Dfile=/Users/kenkrugler/Tools/cascading-wip-1.1-116-hadoop-0.19.0+/cascading-core-1.1-WIP-116.jar -DpomFile=/Users/kenkrugler/Tools/cascading-wip-1.1-116-hadoop-0.19.0+/cascading-core-1.1-WIP-116.pom -Durl=file:/Users/kenkrugler/git/bixo-pages/repo/@
