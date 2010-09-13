@@ -2,6 +2,8 @@ Occasionally Bixo has a dependency on a jar that doesn't exist in the "Maven cen
 
 When that happens, we put it into the Bixo Maven repository. This page describes how that all works, and the steps for adding a new jar.
 
+Note that this process is ONLY required if you're committing code to Bixo, and add a dependency on one of this missing 3rd party jars. Regular users who are creating projects based on Bixo, and need additional "missing" 3rd party jars, should use whatever approach works best for them to resolve their custom jar dependencies. For example, Sonatype has an open source Maven repo system called "Nexus":http://nexus.sonatype.org that's worked well.
+
 h1. Bixo Maven Repository
 
 The Bixo Maven repository's URL is http://bixo.github.com/repo. One day I hope to have this working as http://openbixo.org/repo, but we've run into some issues with CNAMEs, so that's not valid yet.
