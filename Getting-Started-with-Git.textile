@@ -1,4 +1,4 @@
-The Bixo project uses git as its source code control system.
+The "Bixo":http://openbixo.org project uses git as its source code control system.
 
 If you are unfamiliar with git, the official manual is available "here":http://www.kernel.org/pub/software/scm/git/docs/user-manual.html
 
