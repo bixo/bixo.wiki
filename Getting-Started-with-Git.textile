@@ -1,0 +1,13 @@
+The Bixo project uses git as it's source code control system.
+
+If you are unfamiliar with git, the official manual is available "here":http://www.kernel.org/pub/software/scm/git/docs/user-manual.html
+
+If you are coming to git after using svn, there is an excellent reference available "here":http://git.or.cz/course/svn.html
+
+There are GUI tools available for git :
+
+# git-gui is bundled with git (you launch it from your terminal as "git gui").
+# gitk - this is an older application that is still part of the standard git distribution (you launch it by invoking 'gitk' from your terminal window). It does require tcl/tk to be installed on your machine though.
+# For Mac OS users wanting a more native look and feel, there is an alternative -- "gitx":http://gitx.frim.nl/
+# For Windows users an excellent guide to getting started with git and github is "here":http://kylecordes.com/2008/04/30/git-windows-go/
+# From the makers of SmartSVN, you can now get "SmartGit":http://www.syntevo.com/smartgit/index.html.
