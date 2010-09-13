@@ -1,0 +1,34 @@
+Occasionally Bixo has a dependency on a jar that doesn't exist in the "Maven central repository":http://repo1.maven.org/maven2/, or any other public Maven repositories.
+
+When that happens, we put it into the Bixo Maven repository. This page describes how that all works, and the steps for adding a new jar.
+
+h1. Bixo Maven Repository
+
+The Bixo Maven repository's URL is http://bixo.github.com/repo. One day I hope to have this working as http://openbixo.org/repo, but we've run into some issues with CNAMEs, so that's not valid yet.
+
+The repository is unfortunately not browsable, unlike the Maven central repository and others. The reason why is because this Maven repository is actually just a special GitHub repository, called "bixo.github.com". When GitHub sees a repository name called <xxx>.github.com, and <xxx> matches the GitHub account name, then GitHub publishes the contents of that repository via the http://<xxx>.github.com URL. But when it does this publishing, it doesn't automatically add a directory index file if no index.html file exists.
+
+h1. Adding a Jar to the Bixo Maven Repository
+
+# Clone the bixo.github.com repository - e.g. <pre>git clone git@github.com:bixo/bixo.github.com.git bixo-pages</pre>
+# Copy the jar, pom, and various other Maven-related files (sha1) to your local repository
+# Add, commit, and push the changes
+** @cd <path to bixo-pages repository>@
+** @git add repo/@
+** @git commit -am "Adding 3rd party jar xxx"@
+** @git push@
+
+The fun part comes in getting the right Maven files set up properly...
+
+h1. Creating Maven files
+
+# Download the 3rd party jar that you need to add.
+# Fix up the jar name, if necessary. The format needs to be <pre><code><name>-<version>-<optional intermediate release info>.jar</code></pre>. For example, <pre>cascading-core-1.1-WIP-116.jar</pre>, where "WIP-116" is the intermediate release info.
+# Create an appropriate pom.xml file. At a minimum this should have the groupId, artifactId and version set properly. It's great if you can also add any dependencies.
+# Install the jar into your bixo-pages repository.
+
+@mvn deploy:deploy-file -Dfile=<path to jar file> -DpomFile=<path to pom file> -Durl=file://<path to bixo-pages repo>/repo@
+
+For example,
+
+@mvn deploy:deploy-file -Dfile=/Users/kenkrugler/Tools/cascading-wip-1.1-116-hadoop-0.19.0+/cascading-core-1.1-WIP-116.jar -DpomFile=/Users/kenkrugler/Tools/cascading-wip-1.1-116-hadoop-0.19.0+/cascading-core-1.1-WIP-116.pom -Durl=file:///Users/kenkrugler/git/bixo-pages/repo/@
