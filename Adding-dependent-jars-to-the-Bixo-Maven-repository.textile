@@ -27,7 +27,7 @@ h1. Creating Maven files
 # Create an appropriate pom.xml file. At a minimum this should have the groupId, artifactId and version set properly. It's great if you can also add any dependencies.
 # Install the jar into your bixo-pages repository.
 
-@mvn deploy:deploy-file -Dfile=<path to jar file> -DpomFile=<path to pom file> -Durl=file://<path to bixo-pages repo>/repo@
+@mvn deploy:deploy-file -Dfile=<path to jar file> -DpomFile=<path to pom file> -Durl=file:<path to bixo-pages repo>/repo@
 
 For example,
 
