@@ -1,3 +1,4 @@
-This is a forked repository. Have a look at
-        "emi's bixo wiki":/emi/bixo
-        for more information.
+This is a forked repository. It started life as the "emi/bixo":http://github.com/emi/bixo project but the creators of this project are now maintaining this project at "bixo/bixo":http://github.com/bixo/bixo.
+
+Check the "Bixo home page":http://bixo.101tec.com/ for more information regarding this project. 
+       
