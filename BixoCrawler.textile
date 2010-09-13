@@ -17,5 +17,5 @@ h1. Contact Us
 
 If code built on top of Bixo is causing any problems for your site, or you have questions about our spider that are not answered by this page, please get in touch with us!
 
-* Phone: +1 650-210-6378
+* Phone: +1 530-210-6378
 * Email: bixo-dev@groups.yahoo.com
