@@ -8,6 +8,7 @@ There are GUI tools available for git:
 
 # git-gui is bundled with git (you launch it from your terminal as "git gui").
 # gitk - this is an older application that is still part of the standard git distribution (you launch it by invoking 'gitk' from your terminal window). It does require tcl/tk to be installed on your machine though.
-# For Mac OS users wanting a more native look and feel, there is a free alternative -- "GitX":http://gitx.frim.nl/
+# For Mac OS users wanting a more native look and feel, there is a free alternative -- "GitX":http://gitx.frim.nl/ 
+There is also "GitHub for Mac":http://mac.github.com/ which has been created by the folks at GitHub.
 # For Windows users an excellent guide to getting started with git and GitHub is "here":http://kylecordes.com/2008/04/30/git-windows-go/
 # From the makers of SmartSVN, you can now get "SmartGit":http://www.syntevo.com/smartgit/index.html.
