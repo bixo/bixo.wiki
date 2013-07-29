@@ -8,3 +8,5 @@ Check the "Bixo home page":http://openbixo.org/ for more information regarding t
        
 "Adding dependendent jars to the Bixo Maven repository":http://github.com/bixo/bixo/wiki/Adding-dependent-jars-to-the-Bixo-Maven-repository
 
+"Creating a Release":http://github.com/bixo/bixo/wiki/Creating-a-Release
+
