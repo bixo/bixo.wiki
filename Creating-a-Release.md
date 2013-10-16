@@ -13,7 +13,7 @@ little interest to users.
     `% ant test`  
     `% git push`  
 
-2. Temporarily change the version number of the components and commit your changes to your local git repository and the remote git repository
+2. Temporarily change the version number of the components
  - pom.xml
  - build.properties
  - examples/pom.xml : in addition to changing the version for the component also change the 
@@ -23,25 +23,29 @@ little interest to users.
    bixo-core artifact version number.
  - contrib/helpful/build.properties
 
-    % git commit -am "Releasing version x.y.z"
-    % git push
+3. Build the dist  
 
-3. Tag the master with the target release version  
+    `% ant clean-all`  
+    `% ant install`  
+    `% ant dist`  
+
+4. If all goes well, commit your changes to your local git repository and the remote git repository  
+
+    `% git commit -am "Releasing version x.y.z"`  
+    `% git push`
+
+5. Tag the master with the target release version  
 
     `% git tag -am "Tagging version x.y.z" x.y.z`  
     `% git push --tags`
 
-3. Build the dist  
-    `% ant clean-all`  
-    `% ant install`  
-    `% ant dist`  
 
 4. Push the bixo-core jar to conjars  
 
     `% cp ~/.m2/repository/bixo/bixo-core/x.y.z/bixo-core-x.y.z.pom build/`  
     `% scp -i <key> build/pom.xml build/bixo-core-x.y.z.jar repo@conjars.org:`  
 
-5. Update the version numbers to be X.Y-SNAPSHOT
+5. Update (reset) the version numbers to be X.Y-SNAPSHOT  
  - pom.xml
  - build.properties
  - examples/pom.xml : in addition to changing the version for the component also change the 
