@@ -13,14 +13,7 @@ little interest to users.
     `% ant test`  
     `% git push`  
 
-2. Tag the master with the target release version  
-
-    `% git tag -am "Tagging version x.y.z" x.y.z`  
-    `% git push --tags`
-
-3. Build the dist  
-
-  Temporarily change the version number of the components:
+2. Temporarily change the version number of the components and commit your changes to your local git repository and the remote git repository
  - pom.xml
  - build.properties
  - examples/pom.xml : in addition to changing the version for the component also change the 
@@ -30,29 +23,46 @@ little interest to users.
    bixo-core artifact version number.
  - contrib/helpful/build.properties
 
+    % git commit -am "Releasing version x.y.z"
+    % git push
+
+3. Tag the master with the target release version  
+
+    `% git tag -am "Tagging version x.y.z" x.y.z`  
+    `% git push --tags`
+
+3. Build the dist  
     `% ant clean-all`  
     `% ant install`  
     `% ant dist`  
 
-4. Update bixo-core in the Bixo Maven repository  
+4. Push the bixo-core jar to conjars  
 
     `% cp ~/.m2/repository/bixo/bixo-core/x.y.z/bixo-core-x.y.z.pom build/`  
-    `% mvn deploy:deploy-file -Dfile=build/bixo-core-x.y.z.jar -DpomFile=build/bixo-core-x.y.z.pom -Durl=file:///<path to local bixo-pages>/repo/`  
-    `% pushd ../<path to local bixo-pages>`  
-    `% git add repo/`  
-    `% git commit -am "Updating bixo-core to x.y.z"`  
+    `% scp -i <key> build/pom.xml build/bixo-core-x.y.z.jar repo@conjars.org:`  
+
+5. Update the version numbers to be X.Y-SNAPSHOT
+ - pom.xml
+ - build.properties
+ - examples/pom.xml : in addition to changing the version for the component also change the 
+   bixo-core artifact version number.
+ - examples/build.properties
+ - contrib/helpful/pom.xml : in addition to changing the version for the component also change the 
+   bixo-core artifact version number.
+ - contrib/helpful/build.properties
+
+6. Push the new version numbers  
+    `% git commit -am "Bumping (restoring) version number after release"`  
     `% git push`  
-    `% popd`  
 
-5. Upload dist  
+7. Upload the distribution  
 
-  Go to http://github.com/bixo/bixo/downloads  
+  We now provide the distribution via the ScaleUnlimited downloads site.  
   Upload build/bixo-dist-x.y.z.tgz (this will take a while)  
   Remove the previous release (if minor version change)  
 
-6. Revert temporary version changes  
 
-7. Update openbixo.org 
+8. Update openbixo.org 
 
     http://openbixo.org/documentation/getting-started/
     * Maven settings, link
@@ -61,5 +71,4 @@ little interest to users.
 
 9. Future  
 
-  - build dist, upload to GitHub
   - script the above
