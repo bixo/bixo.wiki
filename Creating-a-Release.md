@@ -61,10 +61,9 @@ little interest to users.
 
 7. Upload the distribution  
 
-  We now provide the distribution via the ScaleUnlimited downloads site.  
-  Upload build/bixo-dist-x.y.z.tgz (this will take a while)  
-  Remove the previous release (if minor version change)  
-
+  We now provide the distribution via the ScaleUnlimited downloads site.
+  - upload build/bixo-dist-x.y.z.tgz to public_html/downloads/bixo/
+  - remove the previous release (if minor version change)
 
 8. Update openbixo.org 
 
