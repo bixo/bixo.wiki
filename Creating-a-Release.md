@@ -43,7 +43,7 @@ little interest to users.
 4. Push the bixo-core jar to conjars  
 
     `% cp ~/.m2/repository/bixo/bixo-core/x.y.z/bixo-core-x.y.z.pom build/`  
-    `% scp -i <key> build/pom.xml build/bixo-core-x.y.z.jar repo@conjars.org:`  
+    `% scp -i <key> build/bixo-core-x.y.z.pom build/bixo-core-x.y.z.jar repo@conjars.org:`  
 
 5. Update (reset) the version numbers to be X.Y-SNAPSHOT  
  - pom.xml
