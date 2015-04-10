@@ -28,8 +28,8 @@ This will only be done by committers of the Bixo project, and thus will be of li
     `% bbedit examples/pom.xml` : in addition to changing the version for the component also change the 
    bixo-core artifact version number.  
     `% bbedit examples/build.properties`  
-    `% bbedit contrib/helpful/pom.xml` : in addition to changing the version for the component also change the bixo-core artifact version number.  
-    `% bbedit contrib/helpful/build.properties`  
+    `% bbedit tools/pom.xml` : in addition to changing the version for the component also change the bixo-core artifact version number.  
+    `% bbedit tools/build.properties`  
 
 1. Build the dist  
 
@@ -47,7 +47,7 @@ This will only be done by committers of the Bixo project, and thus will be of li
     `% scp -i <key> pom.xml build/bixo-core-0.9.2.jar repo@conjars.org:`  
 
 1. Test the uploaded jar [optional]  
-    `% rm -rf ~/.m2/bixo/bixo-core/0.9.2`  
+    `% rm -rf ~/.m2/repository/bixo/bixo-core/0.9.2`  
      build and verify the examples
 
 1. Tag the release  
@@ -62,8 +62,8 @@ This will only be done by committers of the Bixo project, and thus will be of li
         `% bbedit build.properties`  
         `% bbedit examples/pom.xml` : in addition to changing the version for the component also change the bixo-core artifact version number.  
         `% bbedit examples/build.properties`  
-        `% bbedit contrib/helpful/pom.xml` : in addition to changing the version for the component also change the bixo-core artifact version number.  
-        `% bbedit contrib/helpful/build.properties`
+        `% bbedit tools/pom.xml` : in addition to changing the version for the component also change the bixo-core artifact version number.  
+        `% bbedit tools/build.properties`
 
         + Push the new version numbers  
         `% git commit -am "Bumping minor version number after creating branch from previous one"`  
@@ -75,8 +75,8 @@ This will only be done by committers of the Bixo project, and thus will be of li
         `% bbedit build.properties`  
         `% bbedit examples/pom.xml` : in addition to changing the version for the component also change the bixo-core artifact version number.  
         `% bbedit examples/build.properties`  
-        `% bbedit contrib/helpful/pom.xml` : in addition to changing the version for the component also change the bixo-core artifact version number.  
-        `% bbedit contrib/helpful/build.properties`
+        `% bbedit tools/pom.xml` : in addition to changing the version for the component also change the bixo-core artifact version number.  
+        `% bbedit tools/build.properties`
 
         + Push the new minor version number  
         `￼% git commit -am "Reverting to SNAPSHOT version number after ￼releasing from branch"`  
