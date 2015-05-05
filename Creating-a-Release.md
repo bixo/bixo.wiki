@@ -30,6 +30,8 @@ This will only be done by committers of the Bixo project, and thus will be of li
     `% bbedit examples/build.properties`  
     `% bbedit tools/pom.xml` : in addition to changing the version for the component also change the bixo-core artifact version number.  
     `% bbedit tools/build.properties`  
+    `% bbedit contrib/helpful/pom.xml` : in addition to changing the version for the component also change the bixo-core artifact version number.  
+    `% bbedit contrib/helpful/build.properties`  
 
 1. Build the dist  
 
@@ -64,6 +66,8 @@ This will only be done by committers of the Bixo project, and thus will be of li
         `% bbedit examples/build.properties`  
         `% bbedit tools/pom.xml` : in addition to changing the version for the component also change the bixo-core artifact version number.  
         `% bbedit tools/build.properties`
+        `% bbedit contrib/helpful/pom.xml` : in addition to changing the version for the component also change the bixo-core artifact version number.  
+        `% bbedit contrib/helpful/build.properties`
 
         + Push the new version numbers  
         `% git commit -am "Bumping minor version number after creating branch from previous one"`  
